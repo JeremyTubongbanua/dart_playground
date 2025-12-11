@@ -1,0 +1,5 @@
+$ atrpc rm -rf ~/.atsign/storage && dart run bin/server_atrpc.dart -a @tastelessbanana -n demo -vv
+INFO|2025-10-09 16:29:23.048554|AtRpc|allowList is {@tastelessbanana}; allowAll is false 
+INFO|2025-10-09 16:29:23.048647|AtRpc|Subscribing to request.\d+.logging.__rpcs.demo@ 
+INFO|2025-10-09 16:29:49.067835|AtRpc|Sending notification @tastelessbanana:ack.1760041788751907.logging.__rpcs.demo@tastelessbanana with payload {reqId: 1760041788751907, respType: ack, payload: {}, message: null} 
+INFO|2025-10-09 16:29:49.253547|AtRpc|Sending notification @tastelessbanana:success.1760041788751907.logging.__rpcs.demo@tastelessbanana with payload {reqId: 1760041788751907, respType: success, payload: {status: success}, message: null} 

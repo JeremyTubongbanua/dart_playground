@@ -1,0 +1,16 @@
+$ atrpc rm -rf ~/.atsign/storage && dart run bin/client_atrpc.dart -a @tastelessbanana -vv -n demo
+INFO|2025-10-09 16:29:48.741491|AtRpc|allowList is {}; allowAll is false 
+INFO|2025-10-09 16:29:48.741584|AtRpc|Subscribing to (success|error|ack|nack).\d+.logging.__rpcs.demo@ 
+INFO|2025-10-09 16:29:48.752207| AtRpcClient |Sending request to @tastelessbanana : {reqId: 1760041788751907, payload: {logType: info, message: Hello, World!
+}} 
+INFO|2025-10-09 16:29:48.752794|AtRpc|Sending notification @tastelessbanana:request.1760041788751907.logging.__rpcs.demo@tastelessbanana with payload {"reqId":1760041788751907,"payload":{"logType":"info","message":"Hello, World!\n"}} 
+INFO|2025-10-09 16:29:49.065971|AtRpc|Notification @tastelessbanana:request.1760041788751907.logging.__rpcs.demo@tastelessbanana sent 
+INFO|2025-10-09 16:29:49.267678| AtRpcClient |Got response {} 
+INFO|2025-10-09 16:29:49.268012| AtRpcClient |Got ack : {reqId: 1760041788751907, respType: ack, payload: {}, message: null} 
+INFO|2025-10-09 16:29:49.272149| AtRpcClient |Got response {} 
+INFO|2025-10-09 16:29:49.272252| AtRpcClient |Got ack : {reqId: 1760041788751907, respType: ack, payload: {}, message: null} 
+INFO|2025-10-09 16:29:49.291543| AtRpcClient |Got response {status: success} 
+INFO|2025-10-09 16:29:49.291633| AtRpcClient |Got success response : {reqId: 1760041788751907, respType: success, payload: {status: success}, message: null}
+{status: success}
+INFO|2025-10-09 16:29:49.294245| AtRpcClient |Got response {status: success} 
+WARNING|2025-10-09 16:29:49.294387| AtRpcClient |Ignoring response, no completer found : {reqId: 1760041788751907, respType: success, payload: {status: success}, message: null} 
